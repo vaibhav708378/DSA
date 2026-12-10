@@ -145,3 +145,5 @@ I enjoy learning new technologies, solving programming challenges, and building 
 </p><div align="center">⭐ If you find this repository useful, consider giving it a star!
 Learning consistently. Solving problems. Growing as a developer.
 </div>
+
+---
